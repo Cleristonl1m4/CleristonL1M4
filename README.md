@@ -1,57 +1,39 @@
-# Olá, eu sou o Clériston! 👋
+# Hi, I'm Cleriston Lima
 
-**Desenvolvedor Full Stack Java | Especialista em Soluções Escaláveis**
+Full-Stack Engineer focused on building reliable web applications with Java or Python, Spring Boot, React, PostgreSQL, Docker and AWS.
 
-Desenvolvedor Full Stack com foco no ecossistema Java, orientado à construção de sistemas escaláveis e sustentáveis em produção. Experiência prática no desenvolvimento de APIs REST consistentes e interfaces funcionais, com decisões técnicas guiadas por contexto não por tendência.Foco em Atuar com arquitetura de microserviços, considerando trade-offs de acoplamento, latência e complexidade operacional. Resolver problemas de negócio com eficiência técnica mensurável, priorizando desempenho, observabilidade e manutenibilidade ao longo do ciclo de vida do sistema.
+I develop REST APIs, responsive interfaces, and AI-enabled application features, with attention to clean architecture, security, maintainability, and practical business outcomes.
 
----
+## Core Stack
 
-### ☕ Backend Development
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
+**Backend:** Java, Spring Boot, Hibernate, REST APIs, JWT, Maven  
+**Frontend:** React, TypeScript, JavaScript, Tailwind CSS  
+**Data:** PostgreSQL, MySQL, SQL Server  
+**Tools:** Docker, Git, GitHub Actions, Postman  
+**AI:** AI integrations and AI-assisted application development
 
-### 💻 Frontend & Web
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+## Selected Projects
 
-### 🗄️ Database & Data Analysis
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
+### [Triangulation Manager](https://github.com/Cleristonl1m4/Triangulation-Manager)
+Full-stack application for managing the activation of triangulation rules.
 
-### 🔧 DevOps & Tools
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
+### [DevLapa API](https://github.com/Cleristonl1m4/devlapa-api)
+Collaborative academic project for operational and financial management of bars and restaurants, built with Java, React, and PostgreSQL.
 
----
+### [Holiday Control API](https://github.com/Cleristonl1m4/holiday-control-api)
+Backend API developed for internal holiday-control workflows at Reptec.
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Cleristonl1m4&theme=react&area=true&hide_border=true" />
-</div>
+## What I Value
 
----
+- Clear, maintainable code
+- Well-designed APIs and data models
+- Secure authentication and authorization
+- Pragmatic architecture decisions
+- Continuous learning and collaboration
 
-## 🚀 Destaques e Projetos
-* **API de Gestão Java/Spring:** Implementação de arquitetura limpa, autenticação JWT.
----
+## Contact
 
-## 🌍 Idiomas
-* **Português:** Nativo
-* **Inglês:** Técnico / Em desenvolvimento
+- LinkedIn: [cleriston-lima](https://www.linkedin.com/in/cl%C3%A9riston-lima-8723632b6/)
+- Email: [cleristonlima180600@gmail.com](mailto:cleristonlima180600@gmail.com)
 
-## 📫 Vamos conversar!
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/clériston-lima-8723632b6/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cleristonlima180600@gmail.com)
-
----
-<div align="center">
-  "O código limpo sempre parece que foi escrito por alguém que se importa."
-</div>
+> "Clean code always looks like it was written by someone who cares."
